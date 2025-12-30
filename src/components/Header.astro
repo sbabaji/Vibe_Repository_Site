@@ -1,0 +1,40 @@
+---
+const currentPath = Astro.url.pathname;
+
+const navItems = [
+  { href: '/', label: 'Home' },
+  { href: '/about', label: 'About' },
+  { href: '/projects', label: 'Projects' }
+];
+---
+
+<header class="border-b border-black/10 bg-white/80 backdrop-blur-sm">
+  <div class="max-w-content mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
+    <a href="/" class="text-xl sm:text-2xl font-heading tracking-wide uppercase">
+      Pete&nbsp;McPherson
+    </a>
+    <nav class="flex items-center gap-6 text-sm sm:text-base font-body">
+      {navItems.map((item) => {
+        const isActive =
+          item.href === '/'
+            ? currentPath === '/'
+            : currentPath.startsWith(item.href);
+        return (
+          <a
+            href={item.href}
+            class={`relative uppercase tracking-wide ${
+              isActive ? 'text-violentRed' : 'text-black'
+            }`}
+          >
+            <span>{item.label}</span>
+            {isActive && (
+              <span class="absolute -bottom-1 left-0 h-0.5 w-full bg-violentRed" />
+            )}
+          </a>
+        );
+      })}
+    </nav>
+  </div>
+</header>
+
+

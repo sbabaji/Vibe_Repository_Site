@@ -1,0 +1,25 @@
+---
+interface Props {
+  title: string;
+  description: string;
+  role?: string;
+}
+
+const { title, description, role } = Astro.props;
+---
+
+<article class="border border-black/10 rounded-xl p-5 sm:p-6 bg-white hover:border-black/40 transition-colors">
+  <h3 class="font-heading uppercase tracking-wide text-base sm:text-lg mb-2">
+    {title}
+  </h3>
+  {role && (
+    <p class="text-xs font-body uppercase tracking-wide text-black/60 mb-2">
+      {role}
+    </p>
+  )}
+  <p class="font-body text-sm sm:text-base text-black/80">
+    {description}
+  </p>
+</article>
+
+

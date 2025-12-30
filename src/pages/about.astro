@@ -1,0 +1,62 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import NewsletterForm from '../components/NewsletterForm.astro';
+---
+
+<BaseLayout
+  title="About – Pete McPherson"
+  description="Placeholder About page for Pete McPherson. Share Pete's story, background, and what he's working on now."
+>
+  <article class="space-y-10">
+    <header class="space-y-4">
+      <h1 class="font-heading uppercase text-2xl sm:text-3xl md:text-4xl">
+        About Pete
+      </h1>
+      <p class="font-body text-base sm:text-lg text-black/80 max-w-2xl">
+        Use this page to tell Pete&apos;s story in depth: where he comes from, the
+        work he&apos;s most proud of, and the themes that run through his career.
+        All text on this page is placeholder copy that should be replaced later.
+      </p>
+    </header>
+
+    <section class="space-y-4">
+      <h2 class="font-heading uppercase tracking-wide text-lg">
+        Background &amp; story
+      </h2>
+      <p class="font-body text-sm sm:text-base text-black/80">
+        Add a narrative-style overview of Pete&apos;s journey: early interests,
+        pivotal moments, and the transitions that led him to his current work.
+        This is the place for a more human, personal version of his bio.
+      </p>
+      <p class="font-body text-sm sm:text-base text-black/80">
+        You can break this into multiple paragraphs or subsections as needed.
+        Consider highlighting key milestones, collaborations, and anything that
+        feels central to Pete&apos;s story.
+      </p>
+    </section>
+
+    <section class="space-y-4">
+      <h2 class="font-heading uppercase tracking-wide text-lg">
+        What Pete is working on now
+      </h2>
+      <p class="font-body text-sm sm:text-base text-black/80">
+        Reserve this space for a clear, up-to-date snapshot of Pete&apos;s current
+        focus: key projects, experiments, or areas of exploration. Visitors
+        should quickly understand where his attention is today.
+      </p>
+    </section>
+
+    <section class="space-y-4 border-t border-black/10 pt-10">
+      <h2 class="font-heading uppercase tracking-wide text-lg">
+        Stay in the loop
+      </h2>
+      <p class="font-body text-sm sm:text-base text-black/80 max-w-2xl">
+        Invite visitors who resonate with Pete&apos;s story to join the newsletter.
+        Describe the kind of updates they&apos;ll receive and how often.
+      </p>
+      <NewsletterForm />
+    </section>
+  </article>
+</BaseLayout>
+
+

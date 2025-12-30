@@ -1,0 +1,64 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import NewsletterForm from '../components/NewsletterForm.astro';
+import ProjectCard from '../components/ProjectCard.astro';
+
+const projects = [
+  {
+    title: 'Placeholder Project One',
+    role: 'Primary creator',
+    description:
+      'Short description of a key project Pete wants to highlight. Share what it is, who it is for, and the outcome. Replace this with real project details later.'
+  },
+  {
+    title: 'Placeholder Project Two',
+    role: 'Collaborator',
+    description:
+      'Another representative project. Use this space to capture the essence of the work and why it matters. Swap this for an actual case study in the future.'
+  },
+  {
+    title: 'Placeholder Project Three',
+    role: 'Experiment',
+    description:
+      'A more experimental or in-progress piece of work. Helpful for showing how Pete thinks and where he is exploring next.'
+  }
+];
+---
+
+<BaseLayout
+  title="Projects – Pete McPherson"
+  description="Placeholder Projects page for Pete McPherson. Showcase a selection of projects and invite visitors to join the newsletter."
+>
+  <section class="space-y-8">
+    <header class="space-y-4">
+      <h1 class="font-heading uppercase text-2xl sm:text-3xl md:text-4xl">
+        Projects
+      </h1>
+      <p class="font-body text-base sm:text-lg text-black/80 max-w-2xl">
+        Use this page to showcase a curated selection of Pete&apos;s work. Replace
+        these cards with real projects, case studies, and links when you are
+        ready.
+      </p>
+    </header>
+
+    <div class="grid gap-6 sm:gap-8 sm:grid-cols-2">
+      {projects.map((project) => (
+        <ProjectCard {...project} />
+      ))}
+    </div>
+
+    <section class="border-t border-black/10 pt-10 space-y-4">
+      <h2 class="font-heading uppercase tracking-wide text-lg">
+        Follow future projects
+      </h2>
+      <p class="font-body text-sm sm:text-base text-black/80 max-w-2xl">
+        Use this section to connect the dots between Pete&apos;s projects and his
+        newsletter. Encourage visitors who like this work to subscribe so they
+        can see what ships next.
+      </p>
+      <NewsletterForm />
+    </section>
+  </section>
+</BaseLayout>
+
+

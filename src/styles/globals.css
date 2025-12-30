@@ -1,0 +1,19 @@
+@import url('https://api.fontshare.com/v2/css?f[]=switzer@400&f[]=khand@700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-white text-black font-body antialiased;
+}
+
+a {
+  @apply text-violentRed underline-offset-4 hover:underline;
+}
+
+button {
+  @apply font-body;
+}
+
+

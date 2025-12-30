@@ -1,0 +1,51 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import NewsletterForm from '../components/NewsletterForm.astro';
+---
+
+<BaseLayout
+  title="Pete McPherson – Portfolio"
+  description="Placeholder homepage for Pete McPherson. Introduce Pete, his work, and invite visitors to join the weekly newsletter."
+>
+  <section class="mb-16">
+    <div class="space-y-6">
+      <p class="font-heading uppercase tracking-[0.15em] text-xs sm:text-sm text-black/60">
+        Placeholder intro
+      </p>
+      <h1 class="font-heading uppercase text-3xl sm:text-4xl md:text-5xl leading-tight max-w-2xl">
+        Concise, bold headline that introduces who Pete is and what he does.
+      </h1>
+      <p class="font-body text-base sm:text-lg text-black/80 max-w-2xl">
+        Use this space to write a short, punchy elevator pitch. Describe Pete&apos;s
+        primary focus, the kind of work he&apos;s known for, and what visitors can
+        expect from this site. Replace all of this with real copy later.
+      </p>
+    </div>
+    <div class="mt-10">
+      <NewsletterForm />
+    </div>
+  </section>
+
+  <section class="border-t border-black/10 pt-10 sm:pt-12 flex flex-col sm:flex-row gap-8 items-start">
+    <div class="flex-1 space-y-4">
+      <h2 class="font-heading uppercase tracking-wide text-lg">
+        Short about blurb
+      </h2>
+      <p class="font-body text-sm sm:text-base text-black/80">
+        Drop a brief summary of Pete&apos;s background here: areas of expertise,
+        notable work, or the themes he cares most about. This is meant to be a
+        quick snapshot that encourages people to explore the full About page.
+      </p>
+    </div>
+    <div class="w-full sm:w-auto">
+      <a
+        href="/projects"
+        class="inline-flex items-center justify-center px-5 py-3 rounded-md border border-black text-black font-heading uppercase tracking-wide text-xs sm:text-sm hover:bg-black hover:text-white transition-colors"
+      >
+        View projects
+      </a>
+    </div>
+  </section>
+</BaseLayout>
+
+
